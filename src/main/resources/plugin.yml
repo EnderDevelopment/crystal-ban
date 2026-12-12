@@ -1,0 +1,8 @@
+name: DiamondParty
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  polis:
+    description: Spawns police around you or removes them.
+    usage: /polis [cagir|temizle]
